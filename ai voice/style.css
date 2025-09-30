@@ -1,0 +1,74 @@
+*{
+     
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+   
+}
+.textcon{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg,#353552,#090979,#AF33C4);
+    width: 100%;
+    min-height: 100vh;
+    font-size: xx-large
+     
+    
+}
+p.h{
+    text-decoration:underline white;
+    color: rgb(240, 18, 92);
+}
+ 
+ .textcon h1{
+    font-weight: 500;
+    font-size: 45px;
+    margin-top: -50px;
+    margin-bottom: 50px;
+}
+.textcon span{
+    color: rgb(179, 34, 59);
+    text-decoration: underline white;
+    
+}
+textarea{
+    width: 600px;
+    height: 250px;
+    background: #403d84;
+    font-size: 15px;
+    border: 0;
+    outline: 0;
+    padding: 20px;
+    border-radius: 10px;
+    resize: none;
+    margin-bottom: 30px;
+}
+textarea::placeholder{
+    font-size: 16px;
+    color: #ddd;
+}
+.row{
+    width: 600px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+button{
+         position: absolute;
+    background: #ff2963;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 30px;
+    border-radius: 35px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    right: 695px;
+     
+}
+ 
+ 
